@@ -1,2 +1,2 @@
 Welcome to the netfox wiki!
-password:123456
+password:不知道密码，好烦
